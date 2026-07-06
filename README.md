@@ -153,3 +153,9 @@ Cyber Security Intern at Syntecxhub
 ## 📜 License
 
 This project is licensed under the MIT License.
+
+## Usage
+
+```bash
+python3 main.py
+```

@@ -53,7 +53,7 @@ def scan_port(port):
 
         scanner.close()
 
-    except:
+    except OSError:
         pass
 
 start_time = time.time()
